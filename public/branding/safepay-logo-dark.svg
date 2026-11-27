@@ -1,0 +1,12 @@
+<svg width="240" height="72" viewBox="0 0 240 72" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Safepay Dark Logo</title>
+  <desc id="desc">Safepay wordmark in white for dark backgrounds.</desc>
+  <rect width="240" height="72" rx="18" fill="#101828" />
+  <g transform="translate(24,16)">
+    <path d="M24 4c10 0 18 3.6 18 8v16c0 7.2-8 13.6-18 16-10-2.4-18-8.8-18-16V12c0-4.4 8-8 18-8z" fill="#8E6BFF" />
+    <path d="M24 14c4.418 0 8 2.239 8 5v2c0 3.761-3.582 5-8 5s-8-1.239-8-5v-2c0-2.761 3.582-5 8-5z" fill="#FFFFFF" opacity="0.9" />
+  </g>
+  <g transform="translate(86,44)" fill="#FFFFFF" font-family="'Inter', sans-serif" font-size="32" font-weight="600">
+    <text>Safepay</text>
+  </g>
+</svg>

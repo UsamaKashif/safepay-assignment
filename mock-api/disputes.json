@@ -1,0 +1,36 @@
+[
+  {
+    "id": "dsp_601",
+    "transactionId": "txn_1003",
+    "merchantId": "mrc_001",
+    "reason": "Goods not delivered",
+    "status": "new",
+    "openedAt": "2024-03-06T09:00:00.000Z"
+  },
+  {
+    "id": "dsp_602",
+    "transactionId": "txn_1002",
+    "merchantId": "mrc_002",
+    "reason": "Duplicate charge",
+    "status": "investigating",
+    "openedAt": "2024-03-03T17:20:00.000Z"
+  },
+  {
+    "id": "dsp_603",
+    "transactionId": "txn_1004",
+    "merchantId": "mrc_002",
+    "reason": "Cardholder reported fraud",
+    "status": "won",
+    "openedAt": "2024-03-07T12:15:00.000Z",
+    "resolvedAt": "2024-03-08T08:30:00.000Z"
+  },
+  {
+    "id": "dsp_604",
+    "transactionId": "txn_1005",
+    "merchantId": "mrc_003",
+    "reason": "Authorization reversed",
+    "status": "lost",
+    "openedAt": "2024-03-07T18:05:00.000Z",
+    "resolvedAt": "2024-03-09T10:45:00.000Z"
+  }
+]

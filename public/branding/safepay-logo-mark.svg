@@ -1,0 +1,13 @@
+<svg width="96" height="96" viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Safepay Mark</title>
+  <desc id="desc">Standalone shield mark for Safepay.</desc>
+  <defs>
+    <linearGradient id="safepayMarkGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8E6BFF" />
+      <stop offset="100%" stop-color="#633CFF" />
+    </linearGradient>
+  </defs>
+  <rect width="96" height="96" rx="24" fill="#F5F6FA" />
+  <path d="M48 18c16 0 30 5.76 30 12.8V52c0 11.52-14 21.76-30 24.96C32 73.76 18 63.52 18 52V30.8C18 23.76 32 18 48 18z" fill="url(#safepayMarkGradient)" />
+  <path d="M48 34c6.627 0 12 3.582 12 8v3.2c0 4.418-5.373 8-12 8s-12-3.582-12-8V42c0-4.418 5.373-8 12-8z" fill="#FFFFFF" opacity="0.95" />
+</svg>

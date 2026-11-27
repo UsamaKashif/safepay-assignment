@@ -1,0 +1,104 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Design tokens come from styles/theme.ts and are injected as CSS variables (:root light, .dark dark)
+ * (see styles/theme-vars.ts + app/layout.tsx). This file only maps them to Tailwind utilities
+ * and derives the soft/ink tints from them.
+ *
+ * After any `npx shadcn add`, delete the oklch()/hsl() colour defaults the CLI pastes here.
+ */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-soft: var(--primary-soft);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  /* Raw status colours: dots, icons, bar segments. Use *-ink on *-soft for text. */
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-success-ink: var(--success-ink);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-warning-ink: var(--warning-ink);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-danger-ink: var(--danger-ink);
+
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-xl: calc(var(--radius-lg) + 4px);
+
+  --shadow-card: var(--shadow-card);
+
+  /* Inter is loaded by next/font in app/layout.tsx, which defines --font-inter on <html>. */
+  --font-sans: var(--font-inter), "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+:root {
+  color-scheme: light;
+  /* Derived from theme.ts colors so borders/inputs stay in sync with the theme */
+  --border: color-mix(in srgb, var(--foreground) 12%, transparent);
+  --input: color-mix(in srgb, var(--foreground) 16%, transparent);
+
+  /*
+   * Status tints. Raw success/warning/danger fail AA as small text on white, so badges and alerts use
+   * `ink` text on a `soft` background. Contrast of each ink/soft pair is >= 4.5:1 (checked, see
+   * styles/AGENTS.md). If a pair ever fails, raise the ink mix % toward --foreground.
+   */
+  --success-soft: color-mix(in srgb, var(--success) 12%, var(--card));
+  --success-ink: color-mix(in srgb, var(--success) 55%, var(--foreground));
+  --warning-soft: color-mix(in srgb, var(--warning) 14%, var(--card));
+  --warning-ink: color-mix(in srgb, var(--warning) 50%, var(--foreground));
+  --danger-soft: color-mix(in srgb, var(--danger) 10%, var(--card));
+  --danger-ink: color-mix(in srgb, var(--danger) 60%, var(--foreground));
+  --primary-soft: color-mix(in srgb, var(--primary) 10%, var(--card));
+  --sidebar-accent: var(--primary-soft);
+}
+
+/* STRETCH: dark mode. Beats `:root` regardless of stylesheet order (the .dark token block is injected by layout.tsx). */
+:root.dark {
+  color-scheme: dark;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    margin: 0;
+  }
+
+  ::selection {
+    @apply bg-primary-soft text-foreground;
+  }
+}

@@ -1,0 +1,60 @@
+[
+  {
+    "id": "mrc_001",
+    "name": "Aurora Fashions",
+    "status": "active",
+    "totalVolume": 128400,
+    "monthlyGrowth": 0.12,
+    "pendingPayout": 6400,
+    "payoutSchedule": "weekly",
+    "contact": {
+      "owner": "Layla Khan",
+      "email": "layla@aurorafashions.example"
+    },
+    "riskRating": "low"
+  },
+  {
+    "id": "mrc_002",
+    "name": "ByteWorks",
+    "status": "watch",
+    "totalVolume": 85400,
+    "monthlyGrowth": -0.05,
+    "pendingPayout": 9200,
+    "payoutSchedule": "daily",
+    "contact": {
+      "owner": "Hamza Ali",
+      "email": "hamza@byteworks.example"
+    },
+    "riskRating": "medium"
+  },
+  {
+    "id": "mrc_003",
+    "name": "Crescent Crafts",
+    "status": "suspended",
+    "totalVolume": 45200,
+    "monthlyGrowth": -0.19,
+    "pendingPayout": 0,
+    "payoutSchedule": "manual",
+    "contact": {
+      "owner": "Nimra Raza",
+      "email": "nimra@crescentcrafts.example"
+    },
+    "riskRating": "high",
+    "notes": "Account under review after chargeback spike"
+  },
+  {
+    "id": "mrc_004",
+    "name": "Desert Bloom Florists",
+    "status": "active",
+    "totalVolume": 0,
+    "monthlyGrowth": 0,
+    "pendingPayout": 0,
+    "payoutSchedule": "monthly",
+    "contact": {
+      "owner": "Sara Malik",
+      "email": "sara@desertbloom.example"
+    },
+    "riskRating": "low",
+    "notes": "New merchant; awaiting first transactions"
+  }
+]

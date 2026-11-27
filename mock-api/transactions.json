@@ -1,0 +1,62 @@
+[
+  {
+    "id": "txn_1001",
+    "merchantId": "mrc_001",
+    "amount": 2450,
+    "currency": "PKR",
+    "status": "succeeded",
+    "createdAt": "2024-03-04T08:12:00.000Z",
+    "cardBrand": "Visa",
+    "cardLast4": "2219"
+  },
+  {
+    "id": "txn_1002",
+    "merchantId": "mrc_002",
+    "amount": 9875,
+    "currency": "PKR",
+    "status": "pending",
+    "createdAt": "2024-03-04T10:45:00.000Z",
+    "cardBrand": "Mastercard",
+    "cardLast4": "7403"
+  },
+  {
+    "id": "txn_1003",
+    "merchantId": "mrc_001",
+    "amount": 12600,
+    "currency": "PKR",
+    "status": "refunded",
+    "createdAt": "2024-03-05T13:33:00.000Z",
+    "cardBrand": "Visa",
+    "cardLast4": "9981"
+  },
+  {
+    "id": "txn_1004",
+    "merchantId": "mrc_002",
+    "amount": 3120,
+    "currency": "PKR",
+    "status": "failed",
+    "createdAt": "2024-03-06T07:05:00.000Z",
+    "cardBrand": "UnionPay",
+    "cardLast4": "1102"
+  },
+  {
+    "id": "txn_1005",
+    "merchantId": "mrc_003",
+    "amount": 7850,
+    "currency": "PKR",
+    "status": "manual_review",
+    "createdAt": "2024-03-06T15:48:00.000Z",
+    "cardBrand": "Visa",
+    "cardLast4": "4556"
+  },
+  {
+    "id": "txn_1006",
+    "merchantId": "mrc_003",
+    "amount": 15400,
+    "currency": "PKR",
+    "status": "succeeded",
+    "createdAt": "2024-03-07T09:20:00.000Z",
+    "cardBrand": "Mastercard",
+    "cardLast4": "3311"
+  }
+]
